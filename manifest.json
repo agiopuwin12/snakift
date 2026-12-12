@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "SNAKIFT \u2014 YouTube Fan Gift Game",
+  "short_name": "SNAKIFT",
+  "description": "An automatic snake survival game with YouTube fan gift collectibles.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#05030b",
+  "theme_color": "#090514",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
